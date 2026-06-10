@@ -3,3 +3,16 @@ main: ru.Natro.JWorldEdit.JWorldEdit
 version: 1.1.0-SNAPSHOT
 api: 1.0.0
 author: Natro
+permissions:
+  we.command:
+    default: true
+    description: Allows using WorldEdit commands
+  we.thru:
+    default: true
+    description: Allows using /thru command
+  we.jumpto:
+    default: true
+    description: Allows using /jumpto command
+  we.compass:
+    default: true
+    description: Allows using compass navigation

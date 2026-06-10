@@ -33,7 +33,7 @@ public class Listener implements cn.nukkit.event.Listener {
                             block.getFloorX() + ", " + block.getFloorY() + ", " + block.getFloorZ());
                 }
                 event.setCancelled(true);
-            } else if (item.getId() == COMPASS_ID && player.isOp() && player.isCreative()) {
+            } else if (item.getId() == COMPASS_ID && player.hasPermission("we.compass")) {
                 event.setCancelled(true);
             }
         } catch (Exception e) {
@@ -74,7 +74,7 @@ public class Listener implements cn.nukkit.event.Listener {
                 }
 
                 event.setCancelled(true);
-            } else if (item.getId() == COMPASS_ID && player.isOp() && player.isCreative()) {
+            } else if (item.getId() == COMPASS_ID && player.hasPermission("we.compass")) {
                 event.setCancelled(true);
 
                 switch (event.getAction()) {

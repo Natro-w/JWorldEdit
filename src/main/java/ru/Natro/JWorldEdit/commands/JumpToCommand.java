@@ -13,8 +13,8 @@ public class JumpToCommand extends WECommand {
 
     @Override
     public void execute(cn.nukkit.Player player, PlayerData wePlayerData, String[] args) {
-        if (!player.isOp() || player.getGamemode() != cn.nukkit.Player.CREATIVE) {
-            player.sendMessage("This command is only available for OP players in creative mode");
+        if (!player.hasPermission("we.jumpto")) {
+            player.sendMessage("You don't have permission to use //jumpto");
             return;
         }
 
